@@ -1,6 +1,6 @@
 {
- "versao": "2026-12-25.1",
- "geradoEm": "2026-12-25T15:02:13-03:00",
+ "versao": "2026-12-25.2",
+ "geradoEm": "2026-12-25T15:48:57-03:00",
  "fontes": [
   {
    "nome": "BHTrans",
@@ -37,7 +37,7 @@
    "sha256": "bd8bed416fc7b8d0e334eb5e8599dbf990bf2ddf8d3aa74b90284eb4357ac147"
   }
  ],
- "total": 518,
+ "total": 523,
  "radares": [
   {
    "id": "bht-CEV-KBH0001-VR",
@@ -4376,6 +4376,76 @@
    "sentidoOficial": "Praça Rui Barbosa / Praça Raul Soares",
    "faixas": 2,
    "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "der-MG010-13.1",
+   "tipo": "velocidade",
+   "limite": 80,
+   "lat": -19.807938,
+   "lon": -43.950106,
+   "direcao": null,
+   "endereco": "MG010 km 13,1, Belo Horizonte",
+   "sentidoOficial": "o DER-MG não diz o sentido (vale nos dois)",
+   "faixas": null,
+   "fonte": "der",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "der-MG010-17.5",
+   "tipo": "velocidade",
+   "limite": 110,
+   "lat": -19.770503,
+   "lon": -43.948346,
+   "direcao": 2,
+   "endereco": "MG010 km 17,5, Vespasiano",
+   "sentidoOficial": "o sentido contrário ao que o Ramon marcou",
+   "faixas": null,
+   "fonte": "der",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "der-MG030-17.6",
+   "tipo": "velocidade",
+   "limite": 40,
+   "lat": -20.000134,
+   "lon": -43.890474,
+   "direcao": null,
+   "endereco": "MG030 km 17,6, Nova Lima",
+   "sentidoOficial": "o DER-MG não diz o sentido (vale nos dois)",
+   "faixas": null,
+   "fonte": "der",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "der-MG030-28",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -20.007347,
+   "lon": -43.835427,
+   "direcao": null,
+   "endereco": "MG030 km 28, Nova Lima",
+   "sentidoOficial": "o DER-MG não diz o sentido (vale nos dois)",
+   "faixas": null,
+   "fonte": "der",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "der-MG424-22.9",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.600562,
+   "lon": -44.044486,
+   "direcao": null,
+   "endereco": "MG424 km 22,9, Pedro Leopoldo",
+   "sentidoOficial": "o DER-MG não diz o sentido (vale nos dois)",
+   "faixas": null,
+   "fonte": "der",
    "confianca": "media",
    "conferidoEm": "2026-12-25"
   },
