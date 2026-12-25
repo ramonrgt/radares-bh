@@ -1,6 +1,6 @@
 {
- "versao": "2026-12-24.1",
- "geradoEm": "2026-12-24T21:20:41-03:00",
+ "versao": "2026-12-25.1",
+ "geradoEm": "2026-12-25T15:02:13-03:00",
  "fontes": [
   {
    "nome": "BHTrans",
@@ -15,6 +15,11 @@
   {
    "nome": "OpenStreetMap",
    "consulta": "2026-12-09"
+  },
+  {
+   "nome": "BHMap",
+   "consulta": "2026-12-25",
+   "sha256": "1a53f0840f42fc127d38226d717d34d60ba666ff603b360176f465f186dfaaa8"
   },
   {
    "nome": "OpenStreetMap Grande BH",
@@ -32,8 +37,22 @@
    "sha256": "bd8bed416fc7b8d0e334eb5e8599dbf990bf2ddf8d3aa74b90284eb4357ac147"
   }
  ],
- "total": 493,
+ "total": 518,
  "radares": [
+  {
+   "id": "bht-CEV-KBH0001-VR",
+   "tipo": "velocidade",
+   "limite": 70,
+   "lat": -19.983658,
+   "lon": -43.981971,
+   "direcao": 127,
+   "endereco": "Anel Rodoviário Celso Mello Azevedo, nº 3.001",
+   "sentidoOficial": "Vitória / Rio de Janeiro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
   {
    "id": "bht-CEV-KBH0002-RV",
    "tipo": "velocidade",
@@ -46,7 +65,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0003-VR",
@@ -60,7 +79,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0004-RV",
@@ -74,7 +93,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0005-VR",
@@ -88,7 +107,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0006-RV",
@@ -102,7 +121,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0007-VR",
@@ -116,7 +135,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0007-VR-df47",
@@ -130,7 +149,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0008-RV",
@@ -144,7 +163,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0009-VR",
@@ -158,21 +177,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0010-RV",
    "tipo": "velocidade",
    "limite": 70,
-   "lat": -19.971383,
-   "lon": -43.990819,
-   "direcao": 326,
+   "lat": -19.971743,
+   "lon": -43.990558,
+   "direcao": 325,
    "endereco": "Anel Rodoviário Celso Mello Azevedo, nº 4.642",
    "sentidoOficial": "Rio de Janeiro / Vitória",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0011-VR",
@@ -186,7 +205,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0012-RV",
@@ -200,7 +219,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0013-VR",
@@ -214,7 +233,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0014-RV",
@@ -228,7 +247,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0015-VR",
@@ -242,21 +261,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0016-RV",
    "tipo": "velocidade",
    "limite": 50,
-   "lat": -19.961659,
-   "lon": -43.999596,
-   "direcao": 331,
+   "lat": -19.961173,
+   "lon": -43.999871,
+   "direcao": 333,
    "endereco": "Rua Juarez Teixeira Pinto, nº 299",
    "sentidoOficial": "Rio de Janeiro / Vitória",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0018-RV",
@@ -270,7 +289,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0022-RV",
@@ -284,21 +303,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0024-RV",
    "tipo": "velocidade",
    "limite": 70,
-   "lat": -19.896569,
-   "lon": -43.980052,
-   "direcao": 27,
+   "lat": -19.895652,
+   "lon": -43.9797,
+   "direcao": 28,
    "endereco": "Anel Rodoviário Celso Mello Azevedo, nº 14.810",
    "sentidoOficial": "Rio de Janeiro / Vitória",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0026-RV",
@@ -312,7 +331,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0028-RV",
@@ -326,7 +345,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0101-CB",
@@ -340,7 +359,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0102-SS",
@@ -354,7 +373,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0103-SS",
@@ -368,7 +387,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0104-SS",
@@ -382,7 +401,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0105-GS",
@@ -396,7 +415,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0106-SS",
@@ -410,7 +429,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0107-CB",
@@ -424,7 +443,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0108-BC",
@@ -438,21 +457,21 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0301-BC",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.95533,
-   "lon": -43.940109,
+   "lat": -19.954362,
+   "lon": -43.93957,
    "direcao": 33,
    "endereco": "Av. Nossa Senhora do Carmo, nº 1925",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
-   "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH0302-CB",
@@ -466,7 +485,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH0401-AR",
+   "tipo": "velocidade",
+   "limite": 40,
+   "lat": -19.959792,
+   "lon": -43.935757,
+   "direcao": null,
+   "endereco": "Rua da Patagônia, a 234 metros da Rua da Groelândia",
+   "sentidoOficial": "Av. Bandeirantes / Rua Haiti",
+   "faixas": 1,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1101-BC",
@@ -480,7 +513,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1102-CB",
@@ -494,21 +527,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1103-BC",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.934776,
-   "lon": -43.993486,
-   "direcao": 23,
+   "lat": -19.935175,
+   "lon": -43.99366,
+   "direcao": 22,
    "endereco": "Av. Amazonas, Nº 6825",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
-   "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1104-CB",
@@ -522,21 +555,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1105-BC",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.938113,
-   "lon": -43.999482,
-   "direcao": 71,
+   "lat": -19.938269,
+   "lon": -43.999906,
+   "direcao": 68,
    "endereco": "Av. Amazonas, Nº 7675",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
-   "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1106-CB",
@@ -550,7 +583,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1107-BC",
@@ -564,7 +597,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1108-CB",
@@ -578,7 +611,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1109-BC",
@@ -592,7 +625,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1201-BB",
@@ -606,7 +639,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1202-BB",
@@ -620,7 +653,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1204-BD",
@@ -634,7 +667,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1205-DM",
@@ -648,7 +681,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH1208-MD",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.991174,
+   "lon": -44.01513,
+   "direcao": 247,
+   "endereco": "Av. Waldyr Soeiro Emrich, a 199 metros da Rua Francisco Duarte de Mendonça",
+   "sentidoOficial": "Milionários / Diamante",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1301-CB",
@@ -662,7 +709,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH1302-BC",
@@ -676,7 +723,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH1402-BB",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.974053,
+   "lon": -44.008589,
+   "direcao": 248,
+   "endereco": "Av. Deputado Álvaro Antônio, a 260 metros da Av. Adão Alves de Souza",
+   "sentidoOficial": "Betânia / Barreiro",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2101-BC",
@@ -690,7 +751,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2118-CB",
@@ -704,7 +765,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2119-BC",
@@ -718,7 +779,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2123-BC",
@@ -732,7 +793,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2126-CB",
@@ -746,7 +807,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2202-CB",
@@ -760,7 +821,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2214-CB",
@@ -774,7 +835,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2401-SL",
@@ -788,21 +849,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH2402-LS",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.860153,
-   "lon": -43.962285,
+   "lat": -19.860384,
+   "lon": -43.962972,
    "direcao": 250,
    "endereco": "Av. Antônio Abrahão Caram, Nº 242",
    "sentidoOficial": "Liberdade / São Luiz",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH3205-BC",
@@ -816,7 +877,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH3208-CB",
@@ -830,7 +891,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH3210-CB",
@@ -844,7 +905,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH3302-CB",
@@ -858,7 +919,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH4102-CB",
@@ -872,7 +933,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH4201-JA",
@@ -886,7 +947,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH4202-AJ",
@@ -900,7 +961,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH4401-BC",
@@ -914,7 +975,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH4403-BC",
@@ -928,7 +989,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH4502-CB",
@@ -942,7 +1003,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5101-BC",
@@ -956,21 +1017,21 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5102-CB",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.905189,
-   "lon": -43.936308,
-   "direcao": 65,
+   "lat": -19.904985,
+   "lon": -43.935733,
+   "direcao": 70,
    "endereco": "Av. Cristiano Machado, esquina Rua Pitangui",
    "sentidoOficial": "Centro / Bairro",
    "faixas": 3,
    "fonte": "bhtrans",
-   "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5103-BC",
@@ -984,7 +1045,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5104-CB",
@@ -998,7 +1059,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5108-CB",
@@ -1012,7 +1073,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5111-BC",
@@ -1026,7 +1087,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5116-CB",
@@ -1040,7 +1101,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5117-BC",
@@ -1054,21 +1115,21 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5118-CB",
    "tipo": "velocidade",
    "limite": 70,
-   "lat": -19.835263,
-   "lon": -43.940059,
+   "lat": -19.834836,
+   "lon": -43.940109,
    "direcao": 353,
    "endereco": "Av. Cristiano Machado, esquina Rua Olivia Maria de Jesus",
    "sentidoOficial": "Centro / Bairro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5120-CB",
@@ -1082,7 +1143,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5121-BC",
@@ -1096,7 +1157,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5123-BC",
@@ -1110,7 +1171,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5201-BC",
@@ -1124,7 +1185,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5202-CB",
@@ -1138,7 +1199,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH5203-BC",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.88595,
+   "lon": -43.91787,
+   "direcao": 203,
+   "endereco": "Av. José Cândido da Silveira, a 416 metros da Rua João das Chagas",
+   "sentidoOficial": "Bairro / Centro",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5204-CB",
@@ -1152,7 +1227,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5301-BC",
@@ -1166,7 +1241,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5302-CB",
@@ -1180,7 +1255,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5303-BC",
@@ -1194,7 +1269,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH5304-CB",
@@ -1208,7 +1283,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6101-BC",
@@ -1222,7 +1297,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6102-CB",
@@ -1236,7 +1311,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6103-BC",
@@ -1250,7 +1325,49 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH6104-CB",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.923484,
+   "lon": -43.978254,
+   "direcao": 276,
+   "endereco": "Av. Teresa Cristina, a 100 metros da Rua Costa Sena",
+   "sentidoOficial": "Centro / Bairro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH6105-BC",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.947896,
+   "lon": -43.986809,
+   "direcao": 296,
+   "endereco": "Av. Teresa Cristina, Nº 8.099",
+   "sentidoOficial": "Bairro / Centro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH6106-CB",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.947893,
+   "lon": -43.98723,
+   "direcao": 135,
+   "endereco": "Av. Teresa Cristina, Nº 6.468",
+   "sentidoOficial": "Centro / Bairro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6202-BC",
@@ -1264,7 +1381,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6203-CB",
@@ -1278,7 +1395,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6205-CB",
@@ -1292,7 +1409,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6206-BC",
@@ -1306,35 +1423,35 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6207-CB",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.932601,
-   "lon": -44.019319,
+   "lat": -19.932834,
+   "lon": -44.019713,
    "direcao": 58,
    "endereco": "Av. Presidente Juscelino Kubitschek, Nº 7.201",
    "sentidoOficial": "Contagem / Belo Horizonte",
    "faixas": 3,
    "fonte": "bhtrans",
-   "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH6209-CB",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.932601,
-   "lon": -44.019319,
+   "lat": -19.932752,
+   "lon": -44.01976,
    "direcao": 58,
    "endereco": "Av. Presidente Juscelino Kubitschek, Nº 7.201",
    "sentidoOficial": "Contagem / Belo Horizonte",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH7101-BC",
@@ -1348,7 +1465,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH7102-CB",
@@ -1362,7 +1479,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH7103-BC",
@@ -1376,7 +1493,35 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH7104-CB",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.912391,
+   "lon": -43.908184,
+   "direcao": 342,
+   "endereco": "Av. dos Andradas, nº 3910",
+   "sentidoOficial": "Centro / Bairro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-CEV-KBH7105-BC",
+   "tipo": "velocidade",
+   "limite": 60,
+   "lat": -19.91046,
+   "lon": -43.909277,
+   "direcao": 154,
+   "endereco": "Av. dos Andradas, oposto ao nº 4020",
+   "sentidoOficial": "Bairro / Centro",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "alta",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH8201-SS",
@@ -1390,7 +1535,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH8201-SS-d376",
@@ -1404,21 +1549,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH9101-BC",
    "tipo": "velocidade",
    "limite": 60,
-   "lat": -19.94036,
-   "lon": -43.953863,
-   "direcao": 354,
+   "lat": -19.940914,
+   "lon": -43.953797,
+   "direcao": 355,
    "endereco": "Av. Raja Gabaglia, Nº 615",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH9102-CB",
@@ -1432,7 +1577,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH9103-BC",
@@ -1446,7 +1591,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH9107-BC",
@@ -1460,7 +1605,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH9201-EN",
@@ -1474,7 +1619,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-CEV-KBH9202-NE",
@@ -1488,7 +1633,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR005-BC",
@@ -1502,7 +1647,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR009-BC",
@@ -1516,7 +1661,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR027-BC",
@@ -1530,7 +1675,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR028-CB",
@@ -1544,7 +1689,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR029-CB",
@@ -1558,7 +1703,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR030-BC",
@@ -1572,7 +1717,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR045-CB",
@@ -1586,7 +1731,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR048-PS",
@@ -1600,7 +1745,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR061-SS",
@@ -1614,7 +1759,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR134-VM",
@@ -1628,7 +1773,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR150-LV",
@@ -1642,7 +1787,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR155-BC",
@@ -1656,7 +1801,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR262-FS",
@@ -1670,7 +1815,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR277-MC",
@@ -1684,7 +1829,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR279-BC",
@@ -1698,7 +1843,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR287-CM",
@@ -1712,7 +1857,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR290-BC",
@@ -1726,7 +1871,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR290_1-SS",
@@ -1740,7 +1885,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR299-MS",
@@ -1754,21 +1899,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR311-AA",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.938867,
-   "lon": -43.935035,
+   "lat": -19.939327,
+   "lon": -43.934752,
    "direcao": 330,
    "endereco": "Av. Cristovão Colombo, Entre Rua Paraíba e Av. Getúlio Vargas",
    "sentidoOficial": "Av. do Contorno / Av. Getúlio vargas",
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR312-CB",
@@ -1782,7 +1927,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR313-BC",
@@ -1796,21 +1941,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR319-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.86597,
-   "lon": -43.957104,
+   "lat": -19.863003,
+   "lon": -43.958223,
    "direcao": 160,
    "endereco": "Av. Presidente Antônio Carlos, Nº 6627",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR320-CB",
@@ -1824,21 +1969,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR321-SP",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.869453,
-   "lon": -43.999048,
-   "direcao": 53,
+   "lat": -19.869579,
+   "lon": -43.999449,
+   "direcao": 76,
    "endereco": "Av. Santa Terezinha, Esquina Av. Heráclito Mourão de Miranda",
    "sentidoOficial": "Santa Terezinha / Paquetá",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR330-CS",
@@ -1852,7 +1997,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR334-PG",
@@ -1866,7 +2011,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR334_1-GP",
@@ -1880,7 +2025,35 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-GBR362-CB",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.947096,
+   "lon": -43.935224,
+   "direcao": 195,
+   "endereco": "Av. Nossa Senhora do Carmo, Esquina Praça da Harmonia",
+   "sentidoOficial": "Centro / Bairro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-GBR369-CB",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.947096,
+   "lon": -43.935224,
+   "direcao": 195,
+   "endereco": "Av. Nossa Senhora do Carmo, Esquina Praça da Harmonia",
+   "sentidoOficial": "Centro / Bairro",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR376-BC",
@@ -1894,7 +2067,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR420-RR",
@@ -1908,7 +2081,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR421-AA",
@@ -1922,7 +2095,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR654-PP",
@@ -1936,7 +2109,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR676-SL",
@@ -1950,7 +2123,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR676_1-SC",
@@ -1964,21 +2137,63 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-GBR683-AA",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.91471,
+   "lon": -43.936015,
+   "direcao": 12,
+   "endereco": "Rua Espírito Santo, Esquina Av. do Contorno",
+   "sentidoOficial": "Av. Afonso Pena / Av. do Contorno",
+   "faixas": 4,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-GBR700-BC",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.914445,
+   "lon": -43.936339,
+   "direcao": 105,
+   "endereco": "Av. do Contorno, Esquina Rua Espírito Santo",
+   "sentidoOficial": "Barro Preto / Centro",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GBR726-MC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.926707,
-   "lon": -43.933804,
+   "lat": -19.927221,
+   "lon": -43.93347,
    "direcao": 329,
    "endereco": "Av. Afonso Pena, Esquina Av. Carandaí",
    "sentidoOficial": "Mangabeiras / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-GBR741-BC",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.914447,
+   "lon": -43.936335,
+   "direcao": 105,
+   "endereco": "Av. do Contorno, Esquina Rua Espírito Santo",
+   "sentidoOficial": "Barro Preto / Centro",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX001-BS",
@@ -1992,7 +2207,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX002-CB",
@@ -2006,7 +2221,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX003-BS",
@@ -2020,7 +2235,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX004-SC",
@@ -2034,7 +2249,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX005-CB",
@@ -2048,7 +2263,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX006-CS",
@@ -2062,7 +2277,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX007-BC",
@@ -2076,7 +2291,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX008-VC",
@@ -2090,7 +2305,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX009-MV",
@@ -2104,7 +2319,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX009-VC",
@@ -2118,7 +2333,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX010-CV",
@@ -2132,7 +2347,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX011-VL",
@@ -2146,7 +2361,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX012-CB",
@@ -2160,7 +2375,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX013-CB",
@@ -2174,7 +2389,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX014-CB",
@@ -2188,7 +2403,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX015-NC",
@@ -2202,21 +2417,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX016-CN",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.954026,
-   "lon": -43.985846,
-   "direcao": 281,
+   "lat": -19.95414,
+   "lon": -43.985407,
+   "direcao": 283,
    "endereco": "Rua Benjamin flores, Esquina Av. Teresa Cristina",
    "sentidoOficial": "Cinquentenário / Nova Cintra",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GCX017-CB",
@@ -2230,7 +2445,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GPX095-RA",
@@ -2244,7 +2459,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-GPX118-RA",
@@ -2258,7 +2473,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR034-CB",
@@ -2272,7 +2487,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR035-TM",
@@ -2286,7 +2501,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR039-BC",
@@ -2300,7 +2515,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR136-CG",
@@ -2314,7 +2529,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR140-CB",
@@ -2328,7 +2543,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR185-CG",
@@ -2342,7 +2557,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR201-CB",
@@ -2356,7 +2571,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR244-CB",
@@ -2370,7 +2585,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR263-BC",
@@ -2384,7 +2599,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR286-SC",
@@ -2392,13 +2607,13 @@
    "limite": null,
    "lat": -19.917466,
    "lon": -43.934705,
-   "direcao": 196,
+   "direcao": null,
    "endereco": "Av. dos Andradas, Esquina Rua dos Caetés",
    "sentidoOficial": "Santa Efigênia / Centro",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR292-SC",
@@ -2406,13 +2621,13 @@
    "limite": null,
    "lat": -19.917466,
    "lon": -43.934705,
-   "direcao": 196,
+   "direcao": null,
    "endereco": "Av. dos Andradas, Esquina Rua dos Caetés",
    "sentidoOficial": "Santa Efigênia / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR298-GC",
@@ -2426,63 +2641,77 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR353-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.917781,
-   "lon": -43.950393,
-   "direcao": 97,
+   "lat": -19.917725,
+   "lon": -43.950907,
+   "direcao": 95,
    "endereco": "Av. do Contorno, Esquina Rua Paracatu",
    "sentidoOficial": "Barro Preto / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR355-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.917781,
-   "lon": -43.950393,
-   "direcao": 97,
+   "lat": -19.917725,
+   "lon": -43.950909,
+   "direcao": 95,
    "endereco": "Av. do Contorno, Esquina Rua Paracatu",
    "sentidoOficial": "Barro Preto / Centro",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR358-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.917502,
-   "lon": -43.946452,
-   "direcao": 14,
+   "lat": -19.917875,
+   "lon": -43.946557,
+   "direcao": 16,
    "endereco": "Rua Mato Grosso, Esquina Av. do Contorno",
    "sentidoOficial": "Barro Preto / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR360-BS",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.915016,
+   "lon": -43.934274,
+   "direcao": 121,
+   "endereco": "Av. do Contorno, Esquina Vd. Jorn. Oswaldo Faria",
+   "sentidoOficial": "Barro Preto / Santa Efigênia",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR365-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.859901,
-   "lon": -43.959372,
-   "direcao": 160,
+   "lat": -19.859054,
+   "lon": -43.959676,
+   "direcao": 159,
    "endereco": "Av. Presidente Antônio Carlos, Esquina Av. Antônio Abrahão Caram",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR381-BC",
@@ -2496,7 +2725,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR382-PP",
@@ -2510,7 +2739,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR384-BC",
@@ -2524,7 +2753,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR387-BS",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.915014,
+   "lon": -43.934279,
+   "direcao": 121,
+   "endereco": "Av. do Contorno, Esquina Vd. Jorn. Oswaldo Faria",
+   "sentidoOficial": "Barro Preto / Santa Efigênia",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR388-PP",
@@ -2538,7 +2781,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR389-AA",
@@ -2552,7 +2795,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR391-CB",
@@ -2566,7 +2809,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR392-BC",
@@ -2580,7 +2823,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR395-BC",
@@ -2594,7 +2837,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR397-CB",
@@ -2608,7 +2851,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR399-CB",
@@ -2622,7 +2865,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR402-BC",
@@ -2636,7 +2879,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR403-BC",
@@ -2650,7 +2893,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR407-MV",
@@ -2664,7 +2907,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR425-SD",
@@ -2678,7 +2921,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR427-SD",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.880201,
+   "lon": -43.912983,
+   "direcao": 355,
+   "endereco": "Rua Quatro mil novecentos e sessenta e quatro, Esquina Av. José Candido da Silveira",
+   "sentidoOficial": "Santa Inês / Dom Joaquim",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR506-BC",
@@ -2692,7 +2949,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR507-CB",
@@ -2706,7 +2963,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR522-SP",
@@ -2720,7 +2977,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR524-CB",
@@ -2734,7 +2991,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR535-BC",
@@ -2748,7 +3005,21 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR536-CN",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.925857,
+   "lon": -43.972486,
+   "direcao": 152,
+   "endereco": "Av. Silva Lobo, Esquina Rua Platina",
+   "sentidoOficial": "Calafate / Nova Suissa",
+   "faixas": 1,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR537-CB",
@@ -2762,7 +3033,35 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR543-CB",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.914413,
+   "lon": -43.935737,
+   "direcao": 284,
+   "endereco": "Av. do Contorno, Esquina Rua Espírito Santo",
+   "sentidoOficial": "Centro / Barro Preto",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR544-CB",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.914414,
+   "lon": -43.935733,
+   "direcao": 284,
+   "endereco": "Av. do Contorno, Esquina Rua Espírito Santo",
+   "sentidoOficial": "Centro / Barro Preto",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR545-CB",
@@ -2776,7 +3075,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR550-SB",
@@ -2790,7 +3089,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR553-BCS",
@@ -2804,7 +3103,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR557-BC",
@@ -2818,7 +3117,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR565-GP",
@@ -2832,7 +3131,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR574-PG",
@@ -2846,7 +3145,35 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR579-CN",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.925857,
+   "lon": -43.972486,
+   "direcao": 152,
+   "endereco": "Av. Silva Lobo, Esquina Rua Platina",
+   "sentidoOficial": "Calafate / Nova Suissa",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SBR580-NC",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.926098,
+   "lon": -43.972258,
+   "direcao": 331,
+   "endereco": "Av. Silva Lobo, Esquina Rua Platina",
+   "sentidoOficial": "Nova Suissa / Calafate",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR582-CS",
@@ -2860,7 +3187,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR585-SC",
@@ -2874,7 +3201,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR586-BS",
@@ -2888,7 +3215,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR588-BS",
@@ -2902,7 +3229,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR590-SC",
@@ -2916,7 +3243,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR612-PP",
@@ -2930,7 +3257,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR616-PP",
@@ -2944,7 +3271,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR631-CB",
@@ -2958,7 +3285,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR641-MT",
@@ -2972,7 +3299,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR650-CB",
@@ -2986,21 +3313,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR717-CB",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.917596,
-   "lon": -43.950374,
+   "lat": -19.917569,
+   "lon": -43.950757,
    "direcao": 274,
    "endereco": "Av. do Contorno, Esquina Rua Paracatu",
    "sentidoOficial": "Centro / Barro Preto",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR724-MJ",
@@ -3014,7 +3341,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR724_1-JM",
@@ -3028,7 +3355,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR745-BC",
@@ -3042,21 +3369,21 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SBR816-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.873003,
-   "lon": -43.954471,
-   "direcao": 163,
+   "lat": -19.872477,
+   "lon": -43.954648,
+   "direcao": 161,
    "endereco": "Av. Presidente Antônio Carlos, Nº 4157",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL077-MC",
@@ -3070,7 +3397,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL112-CM",
@@ -3084,7 +3411,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL113-MC",
@@ -3098,7 +3425,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL114-SS",
@@ -3112,7 +3439,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL115-MC",
@@ -3126,7 +3453,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL116-SS",
@@ -3140,7 +3467,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL117-CM",
@@ -3154,7 +3481,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL119-MC",
@@ -3168,7 +3495,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL120-CM",
@@ -3182,7 +3509,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL121-CM",
@@ -3196,7 +3523,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL122-CM",
@@ -3210,7 +3537,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL123-MC",
@@ -3224,7 +3551,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL124-LC",
@@ -3238,7 +3565,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL125-CF",
@@ -3252,21 +3579,21 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL129-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.918679,
-   "lon": -43.968024,
+   "lat": -19.918889,
+   "lon": -43.968352,
    "direcao": 55,
    "endereco": "Av. Teresa Cristina, Esq. Rua José Viola",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL132-CB",
@@ -3280,7 +3607,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL133-CM",
@@ -3294,7 +3621,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL137-LF",
@@ -3308,7 +3635,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL182-DO",
@@ -3322,7 +3649,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL183-BC",
@@ -3336,7 +3663,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL184-MJ",
@@ -3350,7 +3677,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL185-BC",
@@ -3364,7 +3691,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL186-CB",
@@ -3378,7 +3705,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL187-JM",
@@ -3392,7 +3719,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL188-BC",
@@ -3406,7 +3733,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL189-MJ",
@@ -3420,7 +3747,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL190-MC",
@@ -3434,7 +3761,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL191-CB",
@@ -3448,7 +3775,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL192-CM",
@@ -3462,7 +3789,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL193-TM",
@@ -3476,7 +3803,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL194-CM",
@@ -3490,7 +3817,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL195-MC",
@@ -3504,7 +3831,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL196-MJ",
@@ -3518,7 +3845,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL197-LF",
@@ -3532,7 +3859,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL198-CM",
@@ -3546,7 +3873,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL199-CB",
@@ -3560,7 +3887,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL200-MS",
@@ -3574,21 +3901,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL201-BC",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.918679,
-   "lon": -43.968024,
+   "lat": -19.918885,
+   "lon": -43.968345,
    "direcao": 55,
    "endereco": "Av. Teresa Cristina, Esq. Rua José Viola",
    "sentidoOficial": "Bairro / Centro",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL202-CM",
@@ -3602,7 +3929,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL203-CB",
@@ -3616,7 +3943,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL204-JM",
@@ -3630,7 +3957,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL205-CF",
@@ -3644,7 +3971,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL206-JM",
@@ -3658,7 +3985,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL207-MJ",
@@ -3672,7 +3999,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL208-CB",
@@ -3686,7 +4013,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL209-CB",
@@ -3700,7 +4027,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL210-DO",
@@ -3714,7 +4041,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL237-PB",
@@ -3728,7 +4055,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL238-BC",
@@ -3742,7 +4069,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL240-US",
@@ -3756,7 +4083,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SPL241-SD",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.883053,
+   "lon": -43.913587,
+   "direcao": null,
+   "endereco": "Rua Gustavo da Silveira, Nº 1940",
+   "sentidoOficial": "Santa Inês / Dom Joaquim",
+   "faixas": 3,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL242-BC",
@@ -3770,7 +4111,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL243-BC",
@@ -3784,7 +4125,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL244-SS",
@@ -3798,7 +4139,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL245-SU",
@@ -3812,7 +4153,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL246-SS",
@@ -3826,21 +4167,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL247-DS",
    "tipo": "semaforo",
    "limite": null,
-   "lat": -19.883866,
-   "lon": -43.913523,
-   "direcao": 160,
+   "lat": -19.883069,
+   "lon": -43.913741,
+   "direcao": 170,
    "endereco": "Rua Gustavo da Silveira, Oposto ao Nº 1940",
    "sentidoOficial": "Dom Joaquim / Santa Inês",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL248-CB",
@@ -3854,7 +4195,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL249-SU",
@@ -3868,7 +4209,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL250-EB",
@@ -3882,7 +4223,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL251-BH",
@@ -3896,7 +4237,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL252-HB",
@@ -3910,7 +4251,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL253-CB",
@@ -3924,7 +4265,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL254-BC",
@@ -3938,7 +4279,7 @@
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL255-BP",
@@ -3952,7 +4293,7 @@
    "faixas": 4,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL256-MP",
@@ -3966,7 +4307,21 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
+  },
+  {
+   "id": "bht-DAS-SPL257-BP",
+   "tipo": "semaforo",
+   "limite": null,
+   "lat": -19.968003,
+   "lon": -43.963262,
+   "direcao": 321,
+   "endereco": "Av. Engenheiro Carlos Goulart, Esquina Av. Professor Mário Werneck",
+   "sentidoOficial": "Buritis / Palmeiras",
+   "faixas": 2,
+   "fonte": "bhtrans",
+   "confianca": "media",
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL258-SB",
@@ -3974,13 +4329,13 @@
    "limite": null,
    "lat": -19.919967,
    "lon": -43.95687,
-   "direcao": 195,
+   "direcao": null,
    "endereco": "Av. do Contorno, Esquina Av. Augusto de Lima",
    "sentidoOficial": "Savassi / Barro Preto",
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPL259-BS",
@@ -3988,13 +4343,13 @@
    "limite": null,
    "lat": -19.92,
    "lon": -43.956752,
-   "direcao": 14,
+   "direcao": null,
    "endereco": "Av. do Contorno, Esquina Rua Ituitaba",
    "sentidoOficial": "Barro Preto / Savassi",
    "faixas": 3,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPX126-PP",
@@ -4008,7 +4363,7 @@
    "faixas": 1,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "bht-DAS-SPX131-PP",
@@ -4022,7 +4377,7 @@
    "faixas": 2,
    "fonte": "bhtrans",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n100950563",
@@ -4036,7 +4391,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n10163966568",
@@ -4050,7 +4405,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n10250608323",
@@ -4064,7 +4419,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1050105345",
@@ -4078,7 +4433,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n10792731558",
@@ -4092,7 +4447,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n11020073055",
@@ -4106,7 +4461,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n11159928238",
@@ -4120,7 +4475,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1118693249",
@@ -4134,7 +4489,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n11218453530",
@@ -4148,7 +4503,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n11282417346",
@@ -4162,7 +4517,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778937",
@@ -4176,7 +4531,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778938",
@@ -4190,7 +4545,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778939",
@@ -4204,7 +4559,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778940",
@@ -4218,7 +4573,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778941",
@@ -4232,7 +4587,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778942",
@@ -4246,7 +4601,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778943",
@@ -4260,7 +4615,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407778944",
@@ -4274,7 +4629,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407885355",
@@ -4288,7 +4643,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12407885356",
@@ -4302,7 +4657,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12408256119",
@@ -4316,7 +4671,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12408256120",
@@ -4330,7 +4685,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12410391897",
@@ -4344,7 +4699,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1241516018",
@@ -4358,7 +4713,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1241516019",
@@ -4372,7 +4727,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1241516020",
@@ -4386,7 +4741,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1241516031",
@@ -4400,7 +4755,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12539098703",
@@ -4414,7 +4769,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12541239692",
@@ -4428,7 +4783,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12541239693",
@@ -4442,7 +4797,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12541239694",
@@ -4456,7 +4811,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12541239695",
@@ -4470,7 +4825,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12541239696",
@@ -4484,7 +4839,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12541239697",
@@ -4498,7 +4853,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833338",
@@ -4512,7 +4867,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833339",
@@ -4526,7 +4881,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833340",
@@ -4540,7 +4895,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833341",
@@ -4554,7 +4909,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833342",
@@ -4568,7 +4923,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833343",
@@ -4582,7 +4937,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833344",
@@ -4596,7 +4951,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833345",
@@ -4610,7 +4965,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833347",
@@ -4624,7 +4979,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833348",
@@ -4638,7 +4993,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833349",
@@ -4652,7 +5007,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833350",
@@ -4666,7 +5021,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833351",
@@ -4680,7 +5035,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833352",
@@ -4694,7 +5049,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833353",
@@ -4708,7 +5063,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12542833354",
@@ -4722,7 +5077,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556821260",
@@ -4736,7 +5091,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556858528",
@@ -4750,7 +5105,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556866707",
@@ -4764,7 +5119,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556870854",
@@ -4778,7 +5133,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556874164",
@@ -4792,7 +5147,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556879007",
@@ -4806,7 +5161,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556885900",
@@ -4820,7 +5175,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556892637",
@@ -4834,7 +5189,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12556907917",
@@ -4848,7 +5203,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557207633",
@@ -4862,7 +5217,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557247247",
@@ -4876,7 +5231,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557270946",
@@ -4890,7 +5245,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557272529",
@@ -4904,7 +5259,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557728689",
@@ -4918,7 +5273,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557735126",
@@ -4932,7 +5287,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557750070",
@@ -4946,7 +5301,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557759124",
@@ -4960,7 +5315,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557766472",
@@ -4974,7 +5329,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557775510",
@@ -4988,7 +5343,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557779977",
@@ -5002,7 +5357,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557790987",
@@ -5016,7 +5371,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12557793864",
@@ -5030,7 +5385,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558543745",
@@ -5044,7 +5399,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558562878",
@@ -5058,7 +5413,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558572348",
@@ -5072,7 +5427,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558574936",
@@ -5086,7 +5441,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558577912",
@@ -5100,7 +5455,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558577924",
@@ -5114,7 +5469,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558588839",
@@ -5128,7 +5483,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558609267",
@@ -5142,7 +5497,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558612707",
@@ -5156,7 +5511,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12558633313",
@@ -5170,7 +5525,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12559133964",
@@ -5184,7 +5539,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12559134998",
@@ -5198,7 +5553,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12559137269",
@@ -5212,7 +5567,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12560917070",
@@ -5226,7 +5581,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563210358",
@@ -5240,7 +5595,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563228100",
@@ -5254,7 +5609,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563241832",
@@ -5268,7 +5623,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563248577",
@@ -5282,7 +5637,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563251270",
@@ -5296,7 +5651,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563251668",
@@ -5310,7 +5665,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563254048",
@@ -5324,7 +5679,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563256334",
@@ -5338,7 +5693,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563256337",
@@ -5352,7 +5707,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563268181",
@@ -5366,7 +5721,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563268182",
@@ -5380,7 +5735,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563275797",
@@ -5394,7 +5749,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563279711",
@@ -5408,7 +5763,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563281133",
@@ -5422,7 +5777,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563284048",
@@ -5436,7 +5791,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563290606",
@@ -5450,7 +5805,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563291452",
@@ -5464,7 +5819,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563296947",
@@ -5478,7 +5833,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12563305477",
@@ -5492,7 +5847,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12564982797",
@@ -5506,7 +5861,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12565023495",
@@ -5520,7 +5875,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12565042356",
@@ -5534,7 +5889,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12565777140",
@@ -5548,7 +5903,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12565777141",
@@ -5562,7 +5917,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n12565805447",
@@ -5576,7 +5931,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13062244584",
@@ -5590,7 +5945,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13062244591",
@@ -5604,7 +5959,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13062392459",
@@ -5618,7 +5973,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13062392461",
@@ -5632,7 +5987,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13067821830",
@@ -5646,7 +6001,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13067821853",
@@ -5660,7 +6015,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13067821854",
@@ -5674,7 +6029,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13067821855",
@@ -5688,7 +6043,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13071788284",
@@ -5702,7 +6057,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13071788285",
@@ -5716,7 +6071,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13950699272",
@@ -5730,7 +6085,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n13950707017",
@@ -5744,7 +6099,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14170016990",
@@ -5758,7 +6113,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14170046217",
@@ -5772,7 +6127,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14170052026",
@@ -5786,7 +6141,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14220697587",
@@ -5800,7 +6155,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14220697588",
@@ -5814,7 +6169,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14384583467",
@@ -5828,7 +6183,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n14384583469",
@@ -5842,7 +6197,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1465215085",
@@ -5856,7 +6211,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1470040093",
@@ -5870,7 +6225,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1489228722",
@@ -5884,7 +6239,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1693387038",
@@ -5898,7 +6253,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n173175668",
@@ -5912,7 +6267,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1895395693",
@@ -5926,7 +6281,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n1925480041",
@@ -5940,7 +6295,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2331829027",
@@ -5954,7 +6309,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2338425616",
@@ -5968,7 +6323,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2428035100",
@@ -5982,7 +6337,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2443508683",
@@ -5996,7 +6351,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2455647869",
@@ -6010,7 +6365,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n255584922",
@@ -6024,7 +6379,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2588641257",
@@ -6038,7 +6393,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2802562750",
@@ -6052,7 +6407,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n29685345",
@@ -6066,7 +6421,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n2973570062",
@@ -6080,7 +6435,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n317122212",
@@ -6094,7 +6449,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n317122269",
@@ -6108,7 +6463,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n317122633",
@@ -6122,7 +6477,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n319768921",
@@ -6136,7 +6491,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n32136227",
@@ -6150,7 +6505,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n337316872",
@@ -6164,7 +6519,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n3461660167",
@@ -6178,7 +6533,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n3513911371",
@@ -6192,7 +6547,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n353574501",
@@ -6206,7 +6561,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n3672059085",
@@ -6220,7 +6575,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n3675593055",
@@ -6234,7 +6589,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n3675593057",
@@ -6248,7 +6603,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n3909499778",
@@ -6262,7 +6617,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4058144210",
@@ -6276,7 +6631,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4058144212",
@@ -6290,7 +6645,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4195612231",
@@ -6304,7 +6659,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n445968838",
@@ -6318,7 +6673,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4605042953",
@@ -6332,7 +6687,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4605042954",
@@ -6346,7 +6701,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4605042955",
@@ -6360,7 +6715,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n4828765751",
@@ -6374,7 +6729,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n489181398",
@@ -6388,7 +6743,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032307997",
@@ -6402,7 +6757,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032308010",
@@ -6416,7 +6771,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032308257",
@@ -6430,7 +6785,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032472147",
@@ -6444,7 +6799,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032472150",
@@ -6458,7 +6813,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032472177",
@@ -6472,7 +6827,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5032472193",
@@ -6486,7 +6841,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033160025",
@@ -6500,7 +6855,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299835",
@@ -6514,7 +6869,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299847",
@@ -6528,7 +6883,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299848",
@@ -6542,7 +6897,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299855",
@@ -6556,7 +6911,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299859",
@@ -6570,7 +6925,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299863",
@@ -6584,7 +6939,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299870",
@@ -6598,7 +6953,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5033299871",
@@ -6612,7 +6967,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5055001950",
@@ -6626,7 +6981,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5200589724",
@@ -6640,7 +6995,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5200589725",
@@ -6654,7 +7009,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5200591054",
@@ -6668,7 +7023,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n5313395998",
@@ -6682,7 +7037,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n589170288",
@@ -6696,7 +7051,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n6066156408",
@@ -6710,7 +7065,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n617225339",
@@ -6724,7 +7079,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n6424356293",
@@ -6738,7 +7093,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n6439757046",
@@ -6752,7 +7107,7 @@
    "faixas": null,
    "fonte": "osm+der",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n7795600852",
@@ -6766,7 +7121,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n7801451812",
@@ -6780,7 +7135,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n7810009770",
@@ -6794,7 +7149,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n7818240213",
@@ -6808,7 +7163,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n8888852481",
@@ -6822,7 +7177,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n8939739786",
@@ -6836,7 +7191,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n9599850941",
@@ -6850,7 +7205,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n9599850942",
@@ -6864,7 +7219,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n9599850943",
@@ -6878,7 +7233,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n9613003646",
@@ -6892,7 +7247,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n9613003647",
@@ -6906,7 +7261,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "osm-n997274205",
@@ -6920,7 +7275,7 @@
    "faixas": null,
    "fonte": "osm",
    "confianca": "media",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   },
   {
    "id": "ramon-mg010-km17-5",
@@ -6934,7 +7289,7 @@
    "faixas": null,
    "fonte": "ramon",
    "confianca": "alta",
-   "conferidoEm": "2026-12-24"
+   "conferidoEm": "2026-12-25"
   }
  ]
 }
